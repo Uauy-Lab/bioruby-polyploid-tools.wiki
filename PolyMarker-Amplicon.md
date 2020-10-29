@@ -164,7 +164,8 @@ C
 Execute Polymarker
 
 ```sh
-ruby polymarker_capillary.rb --reference 7B_amplicon_test_reference.fa --sequences 7B_amplicon_test.fa  --genomes_count 3  --output_folder 7B_amplicon_test_out --database 7B_amplicon_test_reference.fa
+ polymarker_capillary.rb --reference 7B_amplicon_test_reference.fa --sequences 7B_amplicon_test.fa  --genomes_count 3  --output 7B_amplicon_test_out --database 7B_amplicon_test_reference.fa
 ```
+
 
 
