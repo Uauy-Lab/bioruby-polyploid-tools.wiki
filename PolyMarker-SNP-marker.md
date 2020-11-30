@@ -37,6 +37,16 @@ Usage: polymarker.rb [options]
     -P, --primers_to_order			 If present, saves a file named primers_to_order which contains the KASP tails
 ```
 
+## Preparing the reference
+
+Before running PolyMarker you have to prepare the reference. The FASTA file has to be uncompressed and you need to index it with samtools and make a the blast database with the following commands:
+
+```sh
+samtools faidx reference.fasta
+makeblastdb -dbtype nucl -in reference.fasta
+
+```
+
 ## Input formats
 
 The following formats are used to define the marker sequences:
